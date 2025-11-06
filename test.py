@@ -25,7 +25,7 @@ top5['hover'] = top5.apply(lambda row: f"""
 Score météo : {row['weather_score']}
 Temp : {row['temp']:.1f}°C | Humidité : {row['humidity']:.0f}% | Pluie : {row['rain']:.1f} mm
 """, axis=1)
-hotels = []
+hotel = []
 
 fig = px.scatter_mapbox(
     top5,
@@ -42,6 +42,7 @@ fig.show()
 
 Image("mapweather.png")
 Image("maphotels.png")
+
 
 
 
