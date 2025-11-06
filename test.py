@@ -43,6 +43,9 @@ fig.show()
 Image("mapweather.png")
 Image("maphotels.png")
 
+//on a donc fait jusqu'au step 4 manque de temps pour le reste...
+
+
 
 
 
